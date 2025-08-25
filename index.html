@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    /* Left Section */
+    .left-panel {
+      width: 30%;
+      background: #1e1e2f;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem;
+    }
+
+    .left-panel img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      object-fit: cover;
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-info {
+      text-align: center;
+    }
+
+    .contact-info h2 {
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-info p {
+      margin: 0.3rem 0;
+      font-size: 0.95rem;
+    }
+
+    /* Right Section */
+    .right-panel {
+      flex: 1;
+      background: #f5f6fa;
+      padding: 2rem;
+      overflow-y: auto;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    section h2 {
+      font-size: 1.6rem;
+      color: #333;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #555;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+
+    section p, section ul {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #444;
+    }
+
+    ul {
+      padding-left: 1.5rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Scrollbar Styling */
+    .right-panel::-webkit-scrollbar {
+      width: 8px;
+    }
+    .right-panel::-webkit-scrollbar-track {
+      background: #ddd;
+    }
+    .right-panel::-webkit-scrollbar-thumb {
+      background: #888;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Left Panel -->
+  <div class="left-panel">
+    <img src="your-photo.jpg" alt="My Photo">
+    <div class="contact-info">
+      <h2>Your Name</h2>
+      <p>Email: your.email@example.com</p>
+      <p>Phone: +91-XXXXXXXXXX</p>
+      <p>Location: Your City, India</p>
+    </div>
+  </div>
+
+  <!-- Right Panel -->
+  <div class="right-panel">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate software engineer with a background in Electrical and Electronics Engineering. 
+        I enjoy building efficient software solutions and exploring new technologies.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul>
+        <li>B.E in Electrical and Electronics Engineering – Your College (Year)</li>
+        <li>High School – Your School (Year)</li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>C++, Java, JavaScript</li>
+        <li>React.js, Spring Boot</li>
+        <li>HTML, CSS</li>
+        <li>Selenium, Playwright, Robot Framework</li>
+        <li>Python, Machine Learning (Scikit-learn, NLTK)</li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul>
+        <li>Internship/Project at [Company Name] – Worked on [Project Description]</li>
+        <li>Personal Projects – Email Spam Detection, eCommerce Website, etc.</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li><b>Email Spam Detection:</b> Built using Python, Scikit-learn, and NLTK.</li>
+        <li><b>eCommerce Website:</b> React.js + Spring Boot project for selling women’s clothing online.</li>
+        <li><b>Web Automation:</b> Selenium & Playwright-based test automation scripts.</li>
+      </ul>
+    </section>
+  </div>
+
+  <script>
+    // Optional: Smooth scroll for internal links (if you add nav later)
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+</body>
+</html>
